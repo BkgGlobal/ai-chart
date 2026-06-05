@@ -1,0 +1,13 @@
+node_modules
+dist
+.next
+.turbo
+.env*
+.pnpm-store
+!.env.example
+!apps/**/.env.example
+*.tsbuildinfo
+packages/i18n/generated
+!packages/i18n/generated/
+!packages/i18n/generated/**/
+!packages/i18n/generated/**/*.json
